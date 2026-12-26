@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shielded-intent-agent"
+version = "1.0.0"
+description = "Privacy-preserving, unsigned-only AI agent intent broker for confidential cross-chain simulations (NEAR Intents, AnomaPay, Nym mixnet policy compatible)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "ShieldedIntentAgent Contributors"}]
+keywords = ["privacy", "intents", "bnb-chain", "near-intents", "anomapay", "nym", "mixnet", "ai-agents"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+shielded-intent-agent = "shielded_intent_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
