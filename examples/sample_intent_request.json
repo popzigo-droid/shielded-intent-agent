@@ -1,0 +1,15 @@
+{
+  "intent_id": "near-bnb-confidential-001",
+  "originAsset": "nep141:usdt.tether-token.near",
+  "destinationAsset": "bsc:0x55d398326f99059ff775485246999027b3197955",
+  "amount": "250000000",
+  "max_slippage_bps": 75,
+  "refundAddress": "demo-refund.near",
+  "recipientAddress": "0x000000000000000000000000000000000000dEaD",
+  "depositType": "CONFIDENTIAL_INTENTS",
+  "deadline": "2027-01-15T23:59:00Z",
+  "ip_address": "198.51.100.24",
+  "user_agent": "ExampleAgent/1.0",
+  "email": "example@example.invalid",
+  "timestamp": "2027-01-12T08:14:29Z"
+}
